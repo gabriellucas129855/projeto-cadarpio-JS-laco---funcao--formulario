@@ -1,0 +1,53 @@
+[
+  {
+    "data": "2025-09-19T00:00:00-03:00",
+    "turno": "integral",
+    "refeicao": {
+      "titulo": "Almoço",
+      "horario": "11:20",
+      "itens": ["arroz", "molho de carne", "macarrão"],
+      "bebida": ["suco de laranja"],
+      "img": ["./img/imagem1.png","./img/imagem3.png"]
+    },
+    "lanche": {
+      "titulo": "Lanche",
+      "horario": "14:50",
+      "itens": ["bolo de carne"],
+      "bebida": ["suco de laranja"],
+      "img": ["./img/imagem2.png", "./img/imagem3.png"]
+    }
+  },
+  {
+    "data": "2025-09-19T00:00:00-03:00",
+    "turno": "manhã",
+    "refeicao": {
+      "titulo": "Almoço",
+      "horario": "09:30",
+      "itens": ["arroz", "molho de carne", "macarrão"],
+      "bebida": ["suco de laranja"],
+      "img": ["./img/imagem1.png"]
+    }
+  },
+  {
+    "data": "2025-09-19T00:00:00-03:00",
+    "turno": "tarde",
+    "refeicao": {
+      "titulo": "Almoço",
+      "horario": "15:00",
+      "itens": ["arroz", "molho de carne", "macarrão"],
+      "bebida": ["suco de laranja"],
+      "img": ["./img/imagem1.png"]
+    }
+  },
+  {
+    "data": "2025-09-19T00:00:00-03:00",
+    "turno": "noturno",
+    "refeicao": {
+      "titulo": "Almoço",
+      "horario": "21:00",
+      "itens": ["arroz", "molho de carne", "macarrão"],
+      "bebida": ["suco de laranja"],
+      "img": ["./img/imagem1.png"]
+    }
+  }
+]
